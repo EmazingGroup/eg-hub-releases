@@ -8,7 +8,7 @@
       "url": "https://github.com/EmazingGroup/eg-hub-releases/releases/download/v0.5.120/EG.Hub.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3dLSUIwR2loSXE4WklyYzFQWU9Nd2hmbm1td3NwR3ZONG9jdXV3U3IxMW9Ba1hndXpGbzJpT09ramZxRDV1UThtRnRhdXRUWXZCS1FmKzM4K3FuUkhLWXdxeTgwd3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUwNzk2CWZpbGU6RUctSHViXzAuNS4xMjBfeDY0LXNldHVwLmV4ZQpIYTZOSHFFSXVuNUVKRks2VTlDcnQ4QjBzQnF6Z1M5S0NSelY5NnUzVGxwN3RpVUtZNTExRVlVT0NUNStSczJaNXRwU3FhSGpqUmxaWWUyMEpIMktBQT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3dLSUIwR2loSWt5Vm9NVGgvUW5lcHF2dEZTZnhjdFN0Ykw4NFdEamdpd2FFdUszYk9HeldET1dvMnRUcWtyaW40TGRBdHFZd2M4MU85L3NvU3d4bk5waUdNZDV0RWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUxMTE2CWZpbGU6RUctSHViXzAuNS4xMjBfeDY0LXNldHVwLmV4ZQowaWd6MFFKUTZweUxhVURreGFaSExBMUhMZTdWSGFCWVNFbHUrZnA2ODRJNGg3MS9FaHNoZHVRanZIMXdBeUhJOHY0eS9xRno0RjZEVms2YmJQR09BUT09Cg==",
       "url": "https://github.com/EmazingGroup/eg-hub-releases/releases/download/v0.5.120/EG-Hub_0.5.120_x64-setup.exe",
       "version": "0.5.120"
     }
