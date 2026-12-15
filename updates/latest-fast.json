@@ -1,16 +1,16 @@
 {
-  "version": "0.5.152",
-  "notes": "EG Hub 0.5.152 (fast ring), source 3983ea33",
-  "pub_date": "2026-12-15T03:19:57Z",
+  "version": "0.5.153",
+  "notes": "EG Hub 0.5.153 (fast ring), source ea3efaf9",
+  "pub_date": "2026-12-15T06:08:33Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3dLSUIwR2loSW1zdlJDQkVlcjc1c0J2SU1RWXNoM2dJWGZDZXZtb0gvRVdpalZSRlBBRWQ5UEM3N3E3K2VSdmU0dUttaUlZRG0zdHdKbDJ2bit6OG9SRDViMnRxVkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAzNDg3CWZpbGU6RUcgSHViLmFwcC50YXIuZ3oKSWtYNEFDRTJnL01VcmJNdEVXdFd0VzVCbWRTbVMrbWIyWWpPcURlMW9qVGFRZWVmcVg5NFdpTzl6aTFyaitwWlg5YkJvZ2N3blhtT2RqMzNLZlc3QWc9PQo=",
-      "url": "https://github.com/EmazingGroup/eg-hub-releases/releases/download/v0.5.152/EG.Hub.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3dLSUIwR2loSXBlelVVaStrV3hkWWZ4WXI2Qmk1NExMTC9mT3phN1QySFJQSE91NkhURUxwUllqR2pRVVpNTnhOQUEyUmN1TlQwdnlhamhjdUNSb2YvYjJYQWx2d0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzEzODgwCWZpbGU6RUcgSHViLmFwcC50YXIuZ3oKMUt2cUh4NXp1cHFuUHpaSFF4NXMwdVh6UXFod3ZJSmhHamlIVnhXZnBuTkJHTVBPV3dpZ3I3b3ArcGRVeWVHZGtYelV1N2t3SnhXSU9UdE9CVE5FQmc9PQo=",
+      "url": "https://github.com/EmazingGroup/eg-hub-releases/releases/download/v0.5.153/EG.Hub.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3dLSUIwR2loSXJscGZnZ0sxaURzZDNCWkQ0WGUwWDVIendLTWR2SWlIaDBOU2xNT0d5MDRGN05DWk9KRnhsNlZYbnVONnkzNWlSTzdmeEZlYlh0Y1BGNXIyaSthVlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA1NzQxCWZpbGU6RUctSHViXzAuNS4xNTJfeDY0LXNldHVwLmV4ZQo5OFhDRXN1YTROWlViKytwdVpSQWlZdFQzalZkMU96aE1tS1pnV1NDVVl4NTI4eG1XTHNYNks0eXpOaHlzTlloZ3pRZFhHY0dUdk9pVlFTbHRDbFpDZz09Cg==",
-      "url": "https://github.com/EmazingGroup/eg-hub-releases/releases/download/v0.5.152/EG-Hub_0.5.152_x64-setup.exe",
-      "version": "0.5.152"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3dLSUIwR2loSWsvenVrMGptanVRY3dCSUt0c0dWSW1weUl2WFdhcUlhV0xvSnRCeHExRXFJWGJhMlZqRyswQnA4WWl0a2svYXZTTmI5dFluZXpmTFpZK2dKb2hVbXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE0ODgzCWZpbGU6RUctSHViXzAuNS4xNTNfeDY0LXNldHVwLmV4ZQp0WjA0Z0hPZm5LT2hsWHNINnkzTFNUdWRpZ1d0d3JyYXNDRHlza2thSEZabkIyKytQTzB4Y05LK0JlOFhiVjRZZUJXd1AvRXpURCswT04yTnJIVGxBQT09Cg==",
+      "url": "https://github.com/EmazingGroup/eg-hub-releases/releases/download/v0.5.153/EG-Hub_0.5.153_x64-setup.exe",
+      "version": "0.5.153"
     }
   },
   "eghub": {
