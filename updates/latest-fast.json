@@ -1,11 +1,11 @@
 {
-  "version": "0.5.151",
-  "notes": "EG Hub 0.5.151 (fast ring), source 75dca67c",
-  "pub_date": "2026-12-14T19:59:33Z",
+  "version": "0.5.152",
+  "notes": "EG Hub 0.5.152 (fast ring), source 3983ea33",
+  "pub_date": "2026-12-15T03:19:57Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3dLSUIwR2loSWsza2hBaHZCdWJuT1BsMXFQWStEZ2tXY2lEY1hhR2lWZnRhcEFMbDF6UkJuT1FaSE5wMEcrd3l3Y3Y4S1hFaVFaa3V4R2xNZEl5Zk5JYlJVZUJFM3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc4MjkwCWZpbGU6RUcgSHViLmFwcC50YXIuZ3oKMWZ2WHlQd0JKbHltdGozYkFhYTNISk1BRHFNVlRuWlBtSWo1Vkl6U2wxVndsd3FWL1lLd3NTa2ZYNEpmd0R3Y1NDREhWTFZ3Z2pMSU9obXA2a1M1Qnc9PQo=",
-      "url": "https://github.com/EmazingGroup/eg-hub-releases/releases/download/v0.5.151/EG.Hub.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3dLSUIwR2loSW1zdlJDQkVlcjc1c0J2SU1RWXNoM2dJWGZDZXZtb0gvRVdpalZSRlBBRWQ5UEM3N3E3K2VSdmU0dUttaUlZRG0zdHdKbDJ2bit6OG9SRDViMnRxVkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAzNDg3CWZpbGU6RUcgSHViLmFwcC50YXIuZ3oKSWtYNEFDRTJnL01VcmJNdEVXdFd0VzVCbWRTbVMrbWIyWWpPcURlMW9qVGFRZWVmcVg5NFdpTzl6aTFyaitwWlg5YkJvZ2N3blhtT2RqMzNLZlc3QWc9PQo=",
+      "url": "https://github.com/EmazingGroup/eg-hub-releases/releases/download/v0.5.152/EG.Hub.app.tar.gz"
     },
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3dLSUIwR2loSXVwV1Y1c2laWHVKQTB2M1FQSW1FSjBodnQ1OVBwYTZFRVlrWFdlNXYvQzN2alRUTW1BRzBReWRhclphWWhjM1c5Y0pUckF4Q09mSURFNDRTelJnRVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzAyNjM3CWZpbGU6RUctSHViXzAuNS4xNTFfeDY0LXNldHVwLmV4ZQptaXBSOE9Bb1lDZVhSOFNOWCtRUFJqc1k4SVRKeGhoaEJ5T0xLU2hHUzBGNTdaeFpvOFVoVUp0eWplcU41Y2VIUmZiSTlTc0Z3d3Q2SUVKOWRCQUxCQT09Cg==",
